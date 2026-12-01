@@ -1,20 +1,11 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import MainScreen from './screens/MainScreen';
+import DonjeScreen from './screens/DonjeScreen';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Hello there!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <DonjeScreen></DonjeScreen>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#9b7171',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
