@@ -1,21 +1,20 @@
-import React from "react";
-import { View ,Text,Button} from "react-native";
+import React from 'react';
+import { View, Text, Button, StyleSheet } from 'react-native';
 
+function DonjeScreen({ navigation }) {
+  return (
+    <View >
+      <Text >
+        Hello from Donje screen!
+      </Text>
 
-const DonjeScreen =()=>{
-    return(
-        <View>
-            <Text>Hello from Donje screen</Text>
-
-
-            <Button
-                title="go to Main Screen"
-                onPress={()=> navigation.goBack()}
-            >
-
-            </Button>
-        </View>
-    )
+      <Button
+        title="Go to Main Screen"
+        onPress={() => navigation.goBack()}
+      />
+    </View>
+  );
 }
 
-export default DonjeScreen                           
+
+export default DonjeScreen;
