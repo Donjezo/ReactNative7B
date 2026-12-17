@@ -1,6 +1,7 @@
 import React from 'react';
 import { View, Text, Button, StyleSheet } from 'react-native';
 import MovieCard from '../components/MovieCard';
+
 function MainScreen({ navigation }) {
   return (
     <View style={styles.container} >
@@ -25,6 +26,10 @@ function MainScreen({ navigation }) {
          year={2008}
           genre="Action"
          rating={9.0}
+      />
+       <Button
+        title="Go to Button Screen"
+        onPress={() => navigation.navigate('ButtonScreen')}
       />
       <Button
         title="Go to Donje Screen"
