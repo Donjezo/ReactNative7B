@@ -7,6 +7,7 @@ import DonjeScreen from './screens/DonjeScreen';
 import ListScreen from './screens/ListScreen';
 import ButtonScreen from './screens/ButtonScreen';
 import MenuScreens from './screens/MenuScreens';
+import StudentsScreen from './screens/SrudentsScreen';
 
 const Stack = createStackNavigator();
 
@@ -35,7 +36,10 @@ export default function App() {
           name="ButtonScreen"
           component={ButtonScreen}
         />
-
+          <Stack.Screen
+          name="Student"
+          component={StudentsScreen}
+        />
 
       </Stack.Navigator>
     </NavigationContainer>

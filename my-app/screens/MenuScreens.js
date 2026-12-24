@@ -47,6 +47,16 @@ function MenuScreens({navigation}){
 
             </TouchableOpacity>
 
+              <TouchableOpacity
+              style={styles.customButton}
+                activeOpacity={0.5}
+                onPress={()=>navigation.navigate('Student')}
+            >
+                <Text style={styles.buttonText}>Go To Student  Screen</Text>
+
+            </TouchableOpacity>
+
+
 
 
         </View>
